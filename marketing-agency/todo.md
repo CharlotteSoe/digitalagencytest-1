@@ -1,0 +1,5 @@
+- [ ] Revert "Why Choose SEED Digital?" section to previous concise format
+- [ ] Create new "About SEED Digital" section after Hero with Mission, Philosophy, and Approach cards
+- [ ] Ensure new section uses consistent branding and icons (e.g., Sprout icon)
+- [ ] Verify layout and responsiveness of the new section
+- [ ] Save a new checkpoint with the updated content
